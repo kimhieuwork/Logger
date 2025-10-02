@@ -1,0 +1,10 @@
+D:\KimHieu\Logger\Logger\bin\Debug\Logger.exe.config
+D:\KimHieu\Logger\Logger\bin\Debug\Logger.exe
+D:\KimHieu\Logger\Logger\bin\Debug\Logger.pdb
+D:\KimHieu\Logger\Logger\obj\Debug\Logger.csproj.AssemblyReference.cache
+D:\KimHieu\Logger\Logger\obj\Debug\Logger.Logger.resources
+D:\KimHieu\Logger\Logger\obj\Debug\Logger.Properties.Resources.resources
+D:\KimHieu\Logger\Logger\obj\Debug\Logger.csproj.GenerateResource.cache
+D:\KimHieu\Logger\Logger\obj\Debug\Logger.csproj.CoreCompileInputs.cache
+D:\KimHieu\Logger\Logger\obj\Debug\Logger.exe
+D:\KimHieu\Logger\Logger\obj\Debug\Logger.pdb
